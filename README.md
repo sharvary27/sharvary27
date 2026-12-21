@@ -48,6 +48,6 @@
 ## 💼 Employer?
 
 > [!IMPORTANT]
-> I'm looking for new grad Software Engineer roles starting 2027. [Download my resume](https://drive.google.com/file/d/1lmW4XQwhj8gK3BnLa40xR6--699VE4jx/view?usp=sharing](https://drive.google.com/file/d/1lmW4XQwhj8gK3BnLa40xR6--699VE4jx/view?usp=sharing)
+> I'm looking for new grad Software Engineer roles starting 2027. [Download my resume](https://drive.google.com/file/d/1lmW4XQwhj8gK3BnLa40xR6--699VE4jx/view?usp=sharing)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=D9BED1&height=120&section=footer" width="100%"/>
